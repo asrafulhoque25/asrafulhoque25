@@ -12,7 +12,7 @@
   <a href="mailto:asrafulhoqueemon25@gmail.com"><img src="assets/cards/btn-email.svg" height="40" alt="Email"></a>
 </p>
 
-<p align="center"><img src="assets/cards/terminal.svg" width="880" alt="whoami: asraful, full-stack web developer in Dhaka. Now: Shopify stores with custom Liquid themes, React and Next.js apps with AI features, writing on the blog, open to freelance and full-time roles."></p>
+<p align="center"><img src="assets/cards/services.svg" width="880" alt="What I can build for you: Shopify stores with custom Liquid themes; WordPress and Webflow business websites; React and Next.js web apps and dashboards with Laravel or Node APIs; AI integrations with OpenAI, Claude and Gemini. Building for the web since 2018, Sr. Web Developer at Getweb Limited, Dhaka."></p>
 
 <p align="center"><img src="assets/cards/stack.svg" width="880" alt="Stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, GSAP, Shopify Liquid, WordPress, WooCommerce, Webflow, ACF, PHP, Laravel, Node.js, MySQL, REST APIs, OpenAI, Claude, Gemini, Figma, Git, Vercel"></p>
 
