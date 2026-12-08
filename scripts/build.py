@@ -342,7 +342,9 @@ LANG_COL = {'JavaScript': '#f1e05a', 'TypeScript': '#3178c6', 'HTML': '#e34c26',
 def languages(d):
     langs = sorted(d['languages'].items(), key=lambda x: -x[1])
     total = sum(v for _, v in langs) or 1
-    top, rest = langs[:7], sum(v for _, v in langs[7:])
+    # languages under 1% are folded into Other so the legend never shows 0%
+    big = [(k, v) for k, v in langs if v / total >= 0.01]
+    top, rest = big[:7], total - sum(v for _, v in big[:7])
     if rest:
         top.append(('Other', rest))
     body = T('Languages I ship in', 36, 62, 30) + t('by code size · own repos', W - 36, 56, 11, MUTE, MONO, anchor='end')
