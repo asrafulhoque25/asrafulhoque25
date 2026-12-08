@@ -134,32 +134,60 @@ def buttons():
         save(f, svg)
 
 
-def terminal():
-    lines = [
-        ('$', 'whoami', BONE),
-        ('', 'asraful · full-stack web developer · Dhaka, Bangladesh', BONE),
-        ('', 'I turn Figma designs into fast, responsive sites and stores.', BONE2),
-        ('$', 'cat now.txt', BONE),
-        ('→', 'building Shopify stores with custom Liquid themes', BONE2),
-        ('→', 'shipping React / Next.js apps with AI features (OpenAI, Claude, Gemini)', BONE2),
-        ('→', 'writing about speed, WordPress and Next.js on my blog', BONE2),
-        ('→', 'open to freelance and full-time roles', BONE2),
-    ]
-    body = (f'<rect x="20" y="20" width="{W-40}" height="230" rx="12" fill="{INK}" stroke="{LINE}"/>'
-            f'<circle cx="40" cy="40" r="5" fill="#ff5f57"/><circle cx="58" cy="40" r="5" fill="#febc2e"/><circle cx="76" cy="40" r="5" fill="#28c840"/>'
-            + t('asraful@dhaka: ~', W / 2, 44, 11, MUTE, MONO, anchor='middle'))
-    y = 78
-    for i, (p, s, c) in enumerate(lines):
-        pc = GREEN if p == '$' else ACC2
-        body += (f'<g class="l" style="animation-delay:{0.25 + i * 0.32:.2f}s">'
-                 + (t(p, 40, y, 13, pc, MONO, 700) if p else '')
-                 + t(s, 60 if p else 40, y, 13, c, MONO, 600 if p == '$' else 400) + '</g>')
-        y += 21 if p != '$' or i == 0 else 21
-        if i == 2: y += 8
-    body += f'<rect class="cur" x="40" y="{y - 11}" width="8" height="14" fill="{GREEN}"/>'
-    style = ('.l{opacity:0;animation:f .4s ease forwards}@keyframes f{to{opacity:1}}'
-             '.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}')
-    save('terminal.svg', card(270, body, style=style))
+SERVICES = [  # icon, title, two lines, tags
+    ('bag', 'Shopify stores', ['Custom themes in Liquid, from Figma', 'to a fast store that sells.'], ['Liquid', 'Theme 2.0', 'Speed']),
+    ('site', 'Business websites', ['WordPress and Webflow sites your team', 'can edit, with clean SEO.'], ['WordPress', 'Webflow', 'SEO']),
+    ('app', 'Web apps & dashboards', ['React and Next.js apps, APIs in', 'Laravel or Node, deployed and fast.'], ['Next.js', 'Laravel', 'APIs']),
+    ('spark', 'AI integrations', ['Chatbots, AI search and automation', 'with OpenAI, Claude and Gemini.'], ['Chatbots', 'AI search', 'Automation']),
+]
+
+
+def icon(kind, x, y, c):
+    """Small line icons drawn in code, 28px box."""
+    sw = f'fill="none" stroke="{c}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"'
+    if kind == 'bag':
+        return (f'<path {sw} d="M{x+5} {y+10}h18l-1.5 15h-15z"/>'
+                f'<path {sw} d="M{x+10} {y+10}v-2.5a4 4 0 0 1 8 0v2.5"/>')
+    if kind == 'site':
+        return (f'<rect {sw} x="{x+3}" y="{y+5}" width="22" height="18" rx="3"/>'
+                f'<path {sw} d="M{x+3} {y+10}h22"/><circle cx="{x+7}" cy="{y+7.6}" r="1" fill="{c}"/>')
+    if kind == 'app':
+        return (f'<rect {sw} x="{x+3}" y="{y+4}" width="9" height="9" rx="2"/><rect {sw} x="{x+16}" y="{y+4}" width="9" height="9" rx="2"/>'
+                f'<rect {sw} x="{x+3}" y="{y+17}" width="9" height="9" rx="2"/><rect x="{x+16}" y="{y+17}" width="9" height="9" rx="2" fill="{c}"/>')
+    return (f'<path fill="{c}" d="M{x+13} {y+3}l2.6 7.4 7.4 2.6-7.4 2.6L{x+13} {y+23}l-2.6-7.4L{x+3} {y+13}l7.4-2.6z"/>'
+            f'<path fill="{c}" d="M{x+23} {y+19}l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1z"/>')
+
+
+def services():
+    """What clients can hire me for: four tiles plus a strip of facts."""
+    body = T('What I can build for you', 36, 62, 30) + T('.', 36 + text_path('What I can build for you', 30)[1], 62, 30, ACC)
+    tw, th, gx = (W - 72 - 14) / 2, 150, 14
+    for i, (ic, title, lines, tags) in enumerate(SERVICES):
+        x, y = 36 + (i % 2) * (tw + gx), 88 + (i // 2) * (th + gx)
+        hi = i == 0
+        body += (f'<rect class="s" style="animation-delay:{i * .12:.2f}s" x="{x:.1f}" y="{y}" width="{tw:.1f}" height="{th}" rx="14" '
+                 f'fill="{INK}" stroke="{ACC if hi else LINE}"/>'
+                 f'<rect x="{x+20:.1f}" y="{y+20}" width="44" height="44" rx="12" fill="{ACC if hi else "#1a1d2e"}"/>'
+                 + icon(ic, x + 28, y + 28, '#ffffff' if hi else ACC2)
+                 + T(title, x + 80, y + 49, 20)
+                 + t(lines[0], x + 20, y + 92, 13, BONE2) + t(lines[1], x + 20, y + 110, 13, BONE2))
+        px = x + 20
+        for tg in tags:
+            w = 14 + len(tg) * 6.6
+            body += (f'<rect x="{px:.1f}" y="{y+122}" width="{w:.0f}" height="20" rx="10" fill="none" stroke="{LINE}"/>'
+                     + t(tg, px + w / 2, y + 135.5, 10.5, MUTE, MONO, 500, 'middle'))
+            px += w + 6
+    # facts strip
+    y = 88 + 2 * (th + gx) + 8
+    facts = [('2018', 'building for the web since'), ('Sr. Web Dev', 'at Getweb Limited, Dhaka'),
+             ('Figma to live', 'design and code, one person'), ('GMT+6', 'works with US, UK, EU')]
+    fw = (W - 72) / 4
+    body += f'<line x1="36" y1="{y}" x2="{W-36}" y2="{y}" stroke="{LINE}"/>'
+    for i, (big, small) in enumerate(facts):
+        fx = 36 + i * fw
+        body += T(big, fx, y + 40, 22, ACC if i == 0 else BONE) + t(small, fx, y + 62, 11.5, MUTE, MONO)
+    style = '.s{animation:f .6s ease both}@keyframes f{from{opacity:.4}to{opacity:1}}'
+    save('services.svg', card(y + 88, body, style=style))
 
 
 STACK = [
@@ -314,7 +342,9 @@ LANG_COL = {'JavaScript': '#f1e05a', 'TypeScript': '#3178c6', 'HTML': '#e34c26',
 def languages(d):
     langs = sorted(d['languages'].items(), key=lambda x: -x[1])
     total = sum(v for _, v in langs) or 1
-    top, rest = langs[:7], sum(v for _, v in langs[7:])
+    # languages under 1% are folded into Other so the legend never shows 0%
+    big = [(k, v) for k, v in langs if v / total >= 0.01]
+    top, rest = big[:7], total - sum(v for _, v in big[:7])
     if rest:
         top.append(('Other', rest))
     body = T('Languages I ship in', 36, 62, 30) + t('by code size · own repos', W - 36, 56, 11, MUTE, MONO, anchor='end')
@@ -333,7 +363,7 @@ def languages(d):
 if __name__ == '__main__':
     CARDS.mkdir(parents=True, exist_ok=True)
     if '--static' in sys.argv or not (CARDS / 'hero.svg').exists():
-        hero(); buttons(); terminal(); stack()
+        hero(); buttons(); services(); stack()
     d = fetch()
     if os.environ.get('STATS_TOKEN'):
         (ROOT / 'data/stats.json').write_text(json.dumps(d, indent=1))
