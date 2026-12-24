@@ -14,6 +14,19 @@
 
 <p align="center"><img src="assets/cards/services.svg" width="880" alt="What I can build for you: Shopify stores with custom Liquid themes; WordPress and Webflow business websites; React and Next.js web apps and dashboards with Laravel or Node APIs; AI integrations with OpenAI, Claude and Gemini. Building for the web since 2018, Sr. Web Developer at Getweb Limited, Dhaka."></p>
 
+<h3 align="center">🛠 15 free tools I built</h3>
+<p align="center"><sub>For store owners, marketers and developers. No sign-up, and nothing is uploaded: every tool runs in your browser.</sub></p>
+<p align="center"><a href="https://asrafulhoque25.github.io/tools/shopify-csv-checker/">Shopify CSV Checker</a> · <a href="https://asrafulhoque25.github.io/tools/profit-margin-calculator/">Profit Margin Calculator</a> · <a href="https://asrafulhoque25.github.io/tools/image-compressor/">Image Compressor &amp; WebP</a> · <a href="https://asrafulhoque25.github.io/tools/meta-tag-preview/">Meta Tag &amp; Google Preview</a> · <a href="https://asrafulhoque25.github.io/tools/schema-markup-generator/">Schema Markup Generator</a> · <a href="https://asrafulhoque25.github.io/tools/robots-txt-generator/">Robots.txt Generator</a> · <a href="https://asrafulhoque25.github.io/tools/word-counter/">Word Counter</a> · <a href="https://asrafulhoque25.github.io/tools/whatsapp-link-generator/">WhatsApp Link Generator</a> · <a href="https://asrafulhoque25.github.io/tools/utm-link-builder/">UTM Link Builder</a> · <a href="https://asrafulhoque25.github.io/tools/qr-code-generator/">QR Code Generator</a> · <a href="https://asrafulhoque25.github.io/tools/favicon-generator/">Favicon Generator</a> · <a href="https://asrafulhoque25.github.io/tools/color-contrast-checker/">Color Contrast Checker</a> · <a href="https://asrafulhoque25.github.io/tools/json-formatter/">JSON Formatter</a> · <a href="https://asrafulhoque25.github.io/tools/case-converter/">Case Converter &amp; Slugs</a> · <a href="https://asrafulhoque25.github.io/tools/password-generator/">Password Generator</a></p>
+<p align="center"><a href="https://asrafulhoque25.github.io/tools/"><b>See all free tools →</b></a></p>
+
+<h3 align="center">✍️ Latest from the blog</h3>
+<p align="center">
+  <a href="https://asrafulhoque25.github.io/blog/free-web-tools/">15 free online tools for Shopify, SEO and web developers</a><br>
+  <a href="https://asrafulhoque25.github.io/blog/shopify-speed-optimization/">Shopify speed optimization: 10 fixes for a slow store</a><br>
+  <a href="https://asrafulhoque25.github.io/blog/shopify-product-csv-import/">Shopify product CSV import without mistakes</a><br>
+  <a href="https://asrafulhoque25.github.io/blog/ai-built-website-launch-checklist/">12 checks before an AI-built website goes live</a>
+</p>
+
 <p align="center"><img src="assets/cards/stack.svg" width="880" alt="Stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, GSAP, Shopify Liquid, WordPress, WooCommerce, Webflow, ACF, PHP, Laravel, Node.js, MySQL, REST APIs, OpenAI, Claude, Gemini, Figma, Git, Vercel"></p>
 
 <p align="center"><img src="assets/cards/numbers.svg" width="880" alt="GitHub contributions in the last year"></p>
