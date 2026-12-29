@@ -19,13 +19,20 @@
 <p align="center"><a href="https://asrafulhoque25.github.io/tools/shopify-csv-checker/">Shopify CSV Checker</a> · <a href="https://asrafulhoque25.github.io/tools/profit-margin-calculator/">Profit Margin Calculator</a> · <a href="https://asrafulhoque25.github.io/tools/image-compressor/">Image Compressor &amp; WebP</a> · <a href="https://asrafulhoque25.github.io/tools/meta-tag-preview/">Meta Tag &amp; Google Preview</a> · <a href="https://asrafulhoque25.github.io/tools/schema-markup-generator/">Schema Markup Generator</a> · <a href="https://asrafulhoque25.github.io/tools/robots-txt-generator/">Robots.txt Generator</a> · <a href="https://asrafulhoque25.github.io/tools/word-counter/">Word Counter</a> · <a href="https://asrafulhoque25.github.io/tools/whatsapp-link-generator/">WhatsApp Link Generator</a> · <a href="https://asrafulhoque25.github.io/tools/utm-link-builder/">UTM Link Builder</a> · <a href="https://asrafulhoque25.github.io/tools/qr-code-generator/">QR Code Generator</a> · <a href="https://asrafulhoque25.github.io/tools/favicon-generator/">Favicon Generator</a> · <a href="https://asrafulhoque25.github.io/tools/color-contrast-checker/">Color Contrast Checker</a> · <a href="https://asrafulhoque25.github.io/tools/json-formatter/">JSON Formatter</a> · <a href="https://asrafulhoque25.github.io/tools/case-converter/">Case Converter &amp; Slugs</a> · <a href="https://asrafulhoque25.github.io/tools/password-generator/">Password Generator</a></p>
 <p align="center"><a href="https://asrafulhoque25.github.io/tools/"><b>See all free tools →</b></a></p>
 
+<h3 align="center">🎮 Lab: experiments in the browser</h3>
+<p align="center"><sub>3D and interactive things I build for fun, each one about a real web problem.</sub></p>
+<p align="center"><a href="https://asraful-lab.vercel.app/racer/"><b>Page Speed Racer</b></a>: drive a browser down a city road and dodge heavy images, JavaScript bundles and layout shifts. Three.js, React Three Fiber, Next.js.<br><a href="https://asraful-lab.vercel.app/">All experiments →</a></p>
+
 <h3 align="center">✍️ Latest from the blog</h3>
 <p align="center">
+  <a href="https://asrafulhoque25.github.io/blog/fix-core-web-vitals/">How to fix Core Web Vitals: LCP, INP and CLS, explained with a racing game</a><br>
   <a href="https://asrafulhoque25.github.io/blog/free-web-tools/">15 free online tools for Shopify, SEO and web developers</a><br>
   <a href="https://asrafulhoque25.github.io/blog/shopify-speed-optimization/">Shopify speed optimization: 10 fixes for a slow store</a><br>
   <a href="https://asrafulhoque25.github.io/blog/shopify-product-csv-import/">Shopify product CSV import without mistakes</a><br>
   <a href="https://asrafulhoque25.github.io/blog/ai-built-website-launch-checklist/">12 checks before an AI-built website goes live</a>
 </p>
+
+<p align="center"><sub>Also writing on <a href="https://dev.to/asraful_hoque">Dev.to</a> and <a href="https://medium.com/@asrafulhoqueemon25">Medium</a> · posting on <a href="https://x.com/AsrafulHoq77641">X</a> · videos on <a href="https://www.youtube.com/@AsrafulHoqueemon">YouTube</a></sub></p>
 
 <p align="center"><img src="assets/cards/stack.svg" width="880" alt="Stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, GSAP, Shopify Liquid, WordPress, WooCommerce, Webflow, ACF, PHP, Laravel, Node.js, MySQL, REST APIs, OpenAI, Claude, Gemini, Figma, Git, Vercel"></p>
 
